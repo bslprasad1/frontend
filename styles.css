@@ -1,0 +1,71 @@
+:root{
+  --card-w: 320px;     /* fixed width for all viewports */
+  --card-h: 500px;     /* fixed height for all viewports */
+  --radius: 18px;
+  --pad: 20px;
+  --blue: #2c7dfa;
+  --bg: #d6e2f0;
+  --text: #1f3251;
+  --muted: #7b879d;
+}
+
+*{ box-sizing: border-box; }
+
+html, body { height: 100%; margin: 0; }
+
+body{
+  display: grid;
+  place-items: center;       /* center on both axes */
+  background: var(--bg);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.stage{
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+}
+
+.card{
+  width: var(--card-w);
+  height: var(--card-h);
+  background: #fff;
+  border-radius: var(--radius);
+  box-shadow: 0 16px 30px rgba(31,50,81,0.15);
+  padding: var(--pad);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.qr-box{
+  width: 100%;
+  background: var(--blue);
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+.qr-box img{
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+}
+
+h1{
+  font-size: 18px;
+  line-height: 1.25;
+  color: var(--text);
+  margin: 8px 0 10px;
+  font-weight: 800;
+}
+
+p{
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--muted);
+  margin: 0;
+}
